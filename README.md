@@ -1,0 +1,2 @@
+# datatypes
+practicing slicing operator
